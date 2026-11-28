@@ -933,12 +933,14 @@ damp down
 dash off
 date back from
 date back to
+dead end
 deal with
 decide on
 declare oneself
 decorate with
 dedicate oneself to
 dedicate to
+deduce from
 deep down
 defend from
 defend…from
@@ -982,6 +984,7 @@ distinguish from
 distinguish…from
 distract from
 distract…from
+divide by
 do a bunk
 do away with
 do business
@@ -989,7 +992,11 @@ do for
 do harm to
 do justice to
 do one's best
+do one's bidding
+do one's bit
+do one's share
 do one's utmost
+do the honors
 do the trick
 do up
 do with
@@ -1006,6 +1013,7 @@ drain away
 draw a comparison
 draw a conclusion
 draw a conclusion from
+draw dividend
 draw in
 draw into
 draw lessons from
@@ -1019,6 +1027,7 @@ draw up
 dream up
 dress up
 drive away
+drive into action
 drive one's point home
 drive out
 drive sb. to do sth.
@@ -1036,6 +1045,7 @@ due to
 dwell on
 dwell upon
 early on
+earn one's keep
 earn one's living
 easy game
 eat one's word
@@ -1044,25 +1054,36 @@ eat up
 ebb and flow
 economic recession
 effect on
+either or
+either…or…
 elaborate on
 elbow sb. out of the way
 eliminate from
 embark on
 embark upon
+embed in
 emerge from
+emphasis on
+enable to
 end up doing
 end up with
 endow with
 endow…with
 engage in
+engage with
 enroll in
 enter into
+enter on
+enter upon
 entitle sb. to
 envision as
 envision…as
+equate with
 equip with
+equipped with
 equip…with
 err on the side of
+escape from
 even as
 even if
 even less
@@ -1075,26 +1096,36 @@ ever so
 every bit
 every now and then
 every other
+every so often
+evolve from
 excel in
 except for
 exchange for
 exchange…for
 exclude from
 exempt from
+exert influence on
 exert oneself to do
 exist in
+experiment on
+experiment upon
+expert in
 explain away
 expose to
 expose…to
 extend from…to
+extend to
 extract from
 face to face
 face up to
 fade away
 fail to
 fair play
+fall asleep
+fall away
 fall back on
 fall behind
+fall down
 fall for
 fall in love
 fall in love with
@@ -1103,63 +1134,101 @@ fall into
 fall off
 fall on
 fall out
+fall out of
 fall prey to
 fall short
 fall short of
 fall through
 fall upon
+far and wide
 far from
+far off
+far-reaching
 feed back
 feed in
 feed into
 feedback on
 feel an interest in
+feel disappointed at
 feel interest in
 feel like
 feel no interest in
 feel the pinch
 fend off
 fetch up
+fight back
 fight down
 fight for
 fight off
+figure of speech
 figure out
 file for
 fill in
 fill out
+fill the bill
 fill up
+fill with
+filter out
 find fault
 find fault with
 find out
 finish off
 finish up
+first and foremost
 first of all
 fish for
+fit for
 fit in
+fit in with
+fit into
+fit to
 fix on
+fix up
 flag up
 flare up
 flash back to
+flash on
 flatter oneself
 flesh out
 flick through
 flush with
 focus on
+fold into
+fold…into
 follow one's cue from
+follow one's example
+follow one's nose
+follow suit
+follow through
+fool about
+fool around
 for a moment
 for a while
+for all
 for an instant
+for anything
+for certain
+for ever
 for example
 for fear of
 for fear that
+for free
+for fun
 for good
 for good and all
+for good measure
 for instance
+for life
 for long
+for nothing
 for one thing
+for one's part
 for purpose of
+for real
+for sale
 for short
 for sure
+for the benefit of
 for the better
 for the moment
 for the most part
@@ -1180,6 +1249,7 @@ from then on
 from time to time
 from today on
 fulfill one's pledge
+full time
 function as
 furnish sth.
 furnish sth. to sb.
@@ -2933,4 +3003,3 @@ wrap up
 write off
 yield to
 zeal for
-deduce from
